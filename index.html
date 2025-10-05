@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pendaftaran Mahasiswa Baru UNTAG Surabaya</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <img src="logo.jpeg" alt="Logo UNTAG" class="logo" />
+      <div class="header-text">
+        <h1>UNIVERSITAS 17 AGUSTUS 1945 SURABAYA</h1>
+        <p><em>An Empowering and Networking University</em></p>
+      </div>
+    </div>
+    <h2>Formulir Pendaftaran Mahasiswa Baru</h2>
+  </header>
+
+  <main>
+    <form id="formPendaftaran" enctype="multipart/form-data">
+      <fieldset>
+        <legend>Data Diri</legend>
+        <label>Nama Lengkap:</label>
+        <input type="text" id="nama" required />
+
+        <label>NIK:</label>
+        <input type="text" id="nik" maxlength="16" required />
+
+        <label>Tempat / Tanggal Lahir:</label>
+        <input type="text" id="ttl" required />
+
+        <label>Jenis Kelamin:</label>
+        <select id="jk" required>
+          <option value="">-- Pilih Jenis Kelamin --</option>
+          <option value="Laki-laki">Laki-laki</option>
+          <option value="Perempuan">Perempuan</option>
+        </select>
+
+        <label>Agama:</label>
+        <select id="agama" required>
+          <option value="">-- Pilih Agama --</option>
+          <option value="Islam">Islam</option>
+          <option value="Kristen">Kristen</option>
+          <option value="Katolik">Katolik</option>
+          <option value="Hindu">Hindu</option>
+          <option value="Buddha">Buddha</option>
+          <option value="Konghucu">Konghucu</option>
+        </select>
+
+        <label>Alamat:</label>
+        <textarea id="alamat" required></textarea>
+
+        <label>Email:</label>
+        <input type="email" id="email" required />
+
+        <label>No. Telepon / WhatsApp:</label>
+        <input type="tel" id="telepon" required />
+
+        <label>Upload Foto (3x4):</label>
+        <input type="file" id="foto" accept="image/*" required />
+      </fieldset>
+
+      <fieldset>
+        <legend>Upload Dokumen Pendukung</legend>
+        <label>Scan Ijazah (PDF / JPG / PNG):</label>
+        <input type="file" id="ijazah" accept=".pdf,.jpg,.jpeg,.png" required />
+
+        <label>Surat Keterangan Sehat:</label>
+        <input type="file" id="suratSehat" accept=".pdf,.jpg,.jpeg,.png" required />
+
+        <label>Bukti Pembayaran:</label>
+        <input type="file" id="buktiBayar" accept=".pdf,.jpg,.jpeg,.png" required />
+
+        <label>Kartu Tanda Penduduk (KTP):</label>
+        <input type="file" id="ktp" accept=".pdf,.jpg,.jpeg,.png" required />
+      </fieldset>
+
+      <fieldset>
+        <legend>Pendidikan & Pilihan Studi</legend>
+
+        <label>Asal Sekolah:</label>
+        <input type="text" id="asalSekolah" required />
+
+        <label>Tahun Lulus:</label>
+        <input type="number" id="tahunLulus" min="2000" max="2025" required />
+
+        <label>Fakultas:</label>
+        <select id="fakultas" required>
+          <option value="">-- Pilih Fakultas --</option>
+        </select>
+
+        <label>Program Studi:</label>
+        <select id="prodi" required>
+          <option value="">-- Pilih Program Studi --</option>
+        </select>
+      </fieldset>
+
+      <button type="submit">Kirim Pendaftaran</button>
+    </form>
+
+    <div id="hasil" class="hasil-container"></div>
+  </main>
+
+  <footer>
+    <p>© 2025 Universitas 17 Agustus 1945 Surabaya</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
